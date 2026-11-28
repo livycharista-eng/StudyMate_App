@@ -118,7 +118,7 @@ Versi APK release StudyMate dapat diunduh melalui tautan berikut:
 
 ## Video Demo
 
-**[Tonton Video Demo StudyMate](LINK-VIDEO-DEMO)**
+**[Tonton Video Demo StudyMate](https://drive.google.com/file/d/1rxgElS3Jv4MOLftIlAiRUzl4ddL-wLCp/view?usp=sharing)**
 
 ## Dokumentasi Slicing UI
 
