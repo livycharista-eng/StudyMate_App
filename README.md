@@ -1,140 +1,140 @@
-# StudyMate 
+# StudyMate 📚
 
-**A Smart Academic Task Management Application**
+**Aplikasi Manajemen Tugas Akademik yang Cerdas**
 
-StudyMate is a mobile application designed to help university students manage their academic activities, organize schedules, track assignments, and maintain productive study habits in one place.
+StudyMate merupakan aplikasi mobile yang dirancang untuk membantu mahasiswa mengelola aktivitas akademik, menyusun jadwal perkuliahan, memantau tugas, serta membangun kebiasaan belajar yang lebih produktif dalam satu platform.
 
-## Features
+## Fitur
 
-### 1. Home
-- View today's class schedule.
-- Check upcoming assignment deadlines.
-- Monitor academic task progress.
+### 1. Home (Beranda)
+- Melihat jadwal perkuliahan hari ini.
+- Memantau tenggat waktu tugas yang akan datang.
+- Melihat perkembangan penyelesaian tugas akademik.
 
-### 2. Task Management
-- Add, edit, and delete tasks.
-- Set task descriptions, subjects, and due dates.
-- Manage task priorities.
-- Mark tasks as completed.
+### 2. Manajemen Tugas
+- Menambahkan, mengubah, dan menghapus tugas.
+- Mengatur deskripsi, mata kuliah, dan tenggat waktu tugas.
+- Menentukan tingkat prioritas tugas.
+- Menandai tugas yang telah selesai.
 
-### 3. Schedule Management
-- Organize weekly class schedules.
-- Add course names, rooms, and class times.
-- View scheduled activities.
+### 3. Manajemen Jadwal
+- Mengatur jadwal perkuliahan mingguan.
+- Menambahkan nama mata kuliah, ruangan, dan waktu perkuliahan.
+- Melihat jadwal kegiatan akademik.
 
 ### 4. Study Timer
-- Pomodoro-style study timer.
-- 25-minute study sessions.
-- 5-minute short breaks.
-- 15-minute long breaks.
-- Pause, resume, stop, and reset timer sessions.
+- Menggunakan timer belajar berbasis metode Pomodoro.
+- Sesi belajar selama 25 menit.
+- Istirahat singkat selama 5 menit.
+- Istirahat panjang selama 15 menit.
+- Menyediakan fitur pause, resume, stop, dan reset timer.
 
-### 5. Study Statistics
-- Track completed study sessions.
-- View daily and weekly study activity.
-- Monitor study progress.
+### 5. Statistik Belajar
+- Mencatat sesi belajar yang telah diselesaikan.
+- Melihat aktivitas belajar harian dan mingguan.
+- Memantau perkembangan aktivitas belajar.
 
-### 6. Profile
-- Manage personal profile information.
-- Update profile picture.
-- Sign out of your account.
+### 6. Profil
+- Mengelola informasi profil pengguna.
+- Mengubah foto profil.
+- Keluar dari akun.
 
-## Tech Stack
+## Teknologi yang Digunakan
 
-| Technology | Purpose |
+| Teknologi | Kegunaan |
 |---|---|
-| Flutter | Mobile application framework |
-| Dart | Programming language |
-| Provider | State management |
-| Firebase Authentication | User authentication |
-| Cloud Firestore | Cloud database |
-| Hive | Local data storage |
-| Image Picker | Profile image selection |
-| Path Provider | Local file management |
-| Poppins | Application typography |
+| Flutter | Framework pengembangan aplikasi mobile |
+| Dart | Bahasa pemrograman |
+| Provider | Manajemen state aplikasi |
+| Firebase Authentication | Autentikasi pengguna |
+| Cloud Firestore | Penyimpanan data berbasis cloud |
+| Hive | Penyimpanan data lokal |
+| Image Picker | Pemilihan foto profil |
+| Path Provider | Pengelolaan file lokal |
+| Poppins | Tipografi aplikasi |
 
-## Architecture
+## Arsitektur Aplikasi
 
-StudyMate uses an MVVM-inspired architecture with the Repository Pattern to separate UI, business logic, and data management.
+StudyMate menggunakan pendekatan arsitektur MVVM (*Model-View-ViewModel*) yang dikombinasikan dengan Repository Pattern untuk memisahkan tampilan antarmuka, logika aplikasi, dan pengelolaan data.
 
-- **Model:** Represents application data.
-- **View:** Displays the user interface.
-- **ViewModel:** Handles application logic and UI state.
-- **Repository:** Manages data access.
-- **Services:** Handle integrations such as Firebase and local storage.
+- **Model:** Merepresentasikan data yang digunakan dalam aplikasi.
+- **View:** Menampilkan antarmuka yang berinteraksi dengan pengguna.
+- **ViewModel:** Mengelola logika aplikasi dan state antarmuka.
+- **Repository:** Mengatur proses pengambilan dan pengelolaan data.
+- **Services:** Menangani integrasi dengan layanan seperti Firebase dan penyimpanan lokal.
 
-## Getting Started
+## Panduan Instalasi
 
-### Prerequisites
+### Persyaratan
 - Flutter SDK
 - Dart SDK
-- Android Studio or Visual Studio Code
-- Firebase project configuration
+- Android Studio atau Visual Studio Code
+- Konfigurasi proyek Firebase
 
-### Installation
+### Langkah Instalasi
 
-1. Clone this repository:
+1. Clone repository berikut:
 
    ```bash
    git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
    ```
 
-2. Navigate to the project directory:
+2. Masuk ke direktori proyek:
 
    ```bash
    cd studymate
    ```
 
-3. Install dependencies:
+3. Instal seluruh dependencies:
 
    ```bash
    flutter pub get
    ```
 
-4. Configure Firebase for your environment if necessary.
+4. Konfigurasikan Firebase sesuai lingkungan pengembangan jika diperlukan.
 
-5. Run the application:
+5. Jalankan aplikasi:
 
    ```bash
    flutter run
    ```
 
-##  Demo Account
+## Akun Demo
 
-You can use the following account to explore the application:
+Gunakan akun berikut untuk mencoba aplikasi StudyMate:
 
-| Field | Credentials |
+| Informasi | Keterangan |
 |---|---|
 | Email | student@mail.com |
 | Password | omahti2026 |
 
-This account is provided for demonstration purposes.
+Akun tersebut disediakan khusus untuk keperluan demonstrasi aplikasi.
 
 ## Download APK
 
-The release APK can be downloaded here:
+Versi APK release StudyMate dapat diunduh melalui tautan berikut:
 
 **[Download StudyMate APK](https://drive.google.com/file/d/1J9tf3LHsFdnpEmZzIh4rgApi9rExYQah/view?usp=drive_link)**
 
-## Demo Video
+## Video Demo
 
-**[Watch StudyMate Demo]()**
+**[Tonton Video Demo StudyMate](LINK-VIDEO-DEMO)**
 
-## Slicing UI Documentation
+## Dokumentasi Slicing UI
 
-**[View Slicing UI Documentation]()**
+**[Lihat Dokumentasi Slicing UI](https://drive.google.com/file/d/1boDZW1cic2hp0aIoH4T4CelrXFrhTmu7/view?usp=drive_link)**
 
-## Limitations
+## Keterbatasan Aplikasi
 
-- Automatic push notifications are not currently implemented.
-- Profile pictures are stored locally on the device.
-- Offline data synchronization is limited.
-- Study statistics can be expanded with more detailed insights.
+- Belum tersedia fitur notifikasi otomatis (*push notifications*).
+- Foto profil disimpan secara lokal pada perangkat.
+- Sinkronisasi data ketika aplikasi digunakan secara offline masih terbatas.
+- Statistik belajar masih dapat dikembangkan dengan analisis yang lebih mendalam.
 
-## Developer
+## Pengembang
 
-Developed as part of the **OmahTI Recruitment 2026/2027**.
+Dikembangkan sebagai bagian dari **OmahTI Recruitment 2026/2027**.
 
 ---
 
-*Study smarter, stay organized, and make every study session count.*
+*Belajar lebih terarah, kelola aktivitas dengan lebih baik, dan manfaatkan setiap sesi belajar secara maksimal.*
