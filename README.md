@@ -114,7 +114,7 @@ Akun tersebut disediakan khusus untuk keperluan demonstrasi aplikasi.
 
 Versi APK release StudyMate dapat diunduh melalui tautan berikut:
 
-**[Download StudyMate APK](https://drive.google.com/file/d/1J9tf3LHsFdnpEmZzIh4rgApi9rExYQah/view?usp=drive_link)**
+**[Download StudyMate APK](https://drive.google.com/file/d/1MVf9En1YU9KtPzP6JeJAIQud8BZN-A37/view?usp=drive_link)**
 
 ## Video Demo
 
